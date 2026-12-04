@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eli Hathaway | Résumé</title>
+    <!-- Bootstrap (Flatly theme from Bootswatch) and Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/flatly/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body { background-color: #f4f6f8; }
+        .resume { max-width: 900px; }
+        .resume a { color: #1d4e89; }
+        .resume h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #1d4e89;
+            border-bottom: 2px solid #1d4e89;
+            padding-bottom: 6px;
+            margin: 2rem 0 1rem;
+        }
+        .entry-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0 1rem; }
+        .roles { list-style: none; padding-left: 0; border-left: 3px solid #f2b705; }
+        .roles li { padding: 2px 0 2px 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0 1rem; }
+        .skill-group .badge { font-size: 0.9rem; font-weight: 500; }
+        @media print {
+            nav, footer, .no-print { display: none !important; }
+            body { background: #fff; }
+            .resume { box-shadow: none !important; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-md bg-primary" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Eli Hathaway</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="resume.html">Résumé</a></li>
+                    <li class="nav-item"><a class="nav-link" href="scratch/scratch.html">Lifting</a></li>
+                    <li class="nav-item"><a class="nav-link" href="app/app.html">App</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <article class="resume card shadow-sm mx-auto p-4 p-md-5">
+            <!-- Header -->
+            <header class="text-center">
+                <h1 class="fw-bold mb-1">Eli Hathaway</h1>
+                <p class="lead mb-2">Information Systems Student · Brigham Young University</p>
+                <p class="mb-0">
+                    <a href="https://github.com/elihathaway17-gif" target="_blank" rel="noopener"><i class="bi bi-github"></i> github.com/elihathaway17-gif</a>
+                </p>
+                <button class="btn btn-outline-primary btn-sm mt-3 no-print" onclick="window.print()">
+                    <i class="bi bi-printer"></i> Print / Save as PDF
+                </button>
+            </header>
+
+            <!-- Education -->
+            <section>
+                <h2><i class="bi bi-mortarboard"></i> Education</h2>
+                <div class="mb-3">
+                    <div class="entry-head">
+                        <strong>Brigham Young University, Provo, UT</strong>
+                        <span class="text-muted">2025 – Expected 2030</span>
+                    </div>
+                    <div>Intended Major: Information Systems</div>
+                    <div class="text-muted">Relevant coursework: IS 201 (web development, data visualization)</div>
+                </div>
+                <div>
+                    <div class="entry-head">
+                        <strong>Powell County High School, Deer Lodge, MT</strong>
+                        <span class="text-muted">Graduated 2023</span>
+                    </div>
+                    <div>GPA: 3.9 · Honor Roll</div>
+                </div>
+            </section>
+
+            <!-- Experience -->
+            <section>
+                <h2><i class="bi bi-briefcase"></i> Experience</h2>
+                <div class="mb-4">
+                    <div class="entry-head">
+                        <strong>Beast Mowed, Deer Lodge, MT</strong>
+                        <span class="text-muted">2019 – Present</span>
+                    </div>
+                    <div class="text-muted mb-2">Family landscaping and installation business · On leave Aug 2023 – Aug 2025 for missionary service</div>
+                    <ul class="roles mb-2">
+                        <li><span class="fw-semibold">Landscape Division Lead</span><span class="text-muted">2026 – Present</span></li>
+                        <li><span class="fw-semibold">Installs Manager</span><span class="text-muted">2025 – 2026</span></li>
+                        <li><span class="fw-semibold">Installation Lead</span><span class="text-muted">2021 – 2023</span></li>
+                        <li><span class="fw-semibold">Mowing Lead</span><span class="text-muted">2019 – 2021</span></li>
+                    </ul>
+                    <ul>
+                        <li>Run the installs side of the business: sprinkler systems, sod, landscape beds, and concrete curbing</li>
+                        <li>Manage installation projects from planning through completion and schedule jobs throughout the season</li>
+                        <li>Work directly with customers to plan their projects and deliver quality results</li>
+                        <li>Operate landscaping and installation equipment safely and efficiently</li>
+                        <li>Promoted through four roles, from Mowing Lead to Landscape Division Lead</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="entry-head">
+                        <strong>Full-time Missionary, Peru Cusco Mission</strong>
+                        <span class="text-muted">Aug 2023 – Aug 2025</span>
+                    </div>
+                    <div class="text-muted mb-2">The Church of Jesus Christ of Latter-day Saints</div>
+                    <ul>
+                        <li>Served for two years in Cusco, Peru, and became fluent in Spanish</li>
+                        <li>Taught, volunteered, and built relationships with people in their own language and culture</li>
+                        <li>Planned daily and weekly goals and schedules while working with a companion</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Skills -->
+            <section>
+                <h2><i class="bi bi-gear"></i> Skills</h2>
+                <div class="row g-3">
+                    <div class="col-sm-6 skill-group">
+                        <div class="fw-semibold mb-1">Technical</div>
+                        <span class="badge bg-primary">HTML</span>
+                        <span class="badge bg-primary">CSS</span>
+                        <span class="badge bg-primary">Python</span>
+                    </div>
+                    <div class="col-sm-6 skill-group">
+                        <div class="fw-semibold mb-1">Business</div>
+                        <span class="badge bg-primary">Project Management</span>
+                        <span class="badge bg-primary">Scheduling</span>
+                        <span class="badge bg-primary">Customer Service</span>
+                    </div>
+                    <div class="col-sm-6 skill-group">
+                        <div class="fw-semibold mb-1">Operations</div>
+                        <span class="badge bg-primary">Machine Operation</span>
+                    </div>
+                    <div class="col-sm-6 skill-group">
+                        <div class="fw-semibold mb-1">Languages</div>
+                        <span class="badge bg-primary">English (Native)</span>
+                        <span class="badge bg-primary">Spanish (Fluent)</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Awards -->
+            <section>
+                <h2><i class="bi bi-trophy"></i> Awards &amp; Activities</h2>
+                <ul class="mb-0">
+                    <li>Honor Roll, Powell County High School</li>
+                    <li>Varsity Basketball, 3 years</li>
+                    <li>Varsity Cross Country, 3 years</li>
+                </ul>
+            </section>
+        </article>
+    </main>
+
+    <footer class="bg-primary text-white py-4">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <span>© 2026 Eli Hathaway</span>
+            <a href="https://github.com/elihathaway17-gif" class="text-white fs-4" target="_blank" rel="noopener" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

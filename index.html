@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eli Hathaway | Portfolio</title>
+    <!-- Bootstrap (Flatly theme from Bootswatch) and Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/flatly/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body { background-color: #f4f6f8; }
+        .hero { background: linear-gradient(135deg, #2c3e50, #1d4e89); }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #f2b705;
+            color: #2c3e50;
+            font-size: 2.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 5px solid rgba(255, 255, 255, 0.85);
+        }
+        .icon-circle {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background-color: #e8eef6;
+            color: #1d4e89;
+            font-size: 1.6rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card-img-top.cover { height: 220px; object-fit: cover; }
+        .card { border: 0; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-md bg-primary" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Eli Hathaway</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resume.html">Résumé</a></li>
+                    <li class="nav-item"><a class="nav-link" href="scratch/scratch.html">Lifting</a></li>
+                    <li class="nav-item"><a class="nav-link" href="app/app.html">App</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero text-white py-5">
+        <div class="container py-md-4">
+            <div class="d-flex flex-column flex-md-row align-items-center gap-4 text-center text-md-start">
+                <div class="avatar flex-shrink-0" aria-hidden="true">EH</div>
+                <div>
+                    <h1 class="display-5 fw-bold mb-2">Eli Hathaway</h1>
+                    <p class="lead mb-4">
+                        Information Systems student at BYU · Landscape Division Lead at Beast Mowed · Fluent in Spanish
+                    </p>
+                    <a href="resume.html" class="btn btn-light btn-lg me-2 mb-2">
+                        <i class="bi bi-file-earmark-person"></i> View My Résumé
+                    </a>
+                    <a href="https://github.com/elihathaway17-gif" class="btn btn-outline-light btn-lg mb-2" target="_blank" rel="noopener">
+                        <i class="bi bi-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <!-- About -->
+        <section class="row justify-content-center mb-5">
+            <div class="col-lg-9">
+                <h2 class="fw-bold mb-3">About Me</h2>
+                <p class="fs-5">
+                    I grew up in Deer Lodge, Montana, working for Beast Mowed, my family's landscaping and installation
+                    business. I started on the mowing crew in 2019 and worked my way up to running the installs side
+                    of the business: sprinkler systems, sod, landscape beds, and concrete curbing. Today I lead the
+                    landscape division.
+                </p>
+                <p class="fs-5">
+                    From 2023 to 2025 I served a two-year mission in Cusco, Peru, where I became fluent in Spanish.
+                    Now I'm at Brigham Young University working toward a degree in Information Systems, where I'm
+                    learning to combine technology and business to solve real problems.
+                </p>
+            </div>
+        </section>
+
+        <!-- Highlights -->
+        <section class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm text-center p-4">
+                    <div><span class="icon-circle mb-3"><i class="bi bi-mortarboard"></i></span></div>
+                    <h3 class="h5 fw-bold">Education</h3>
+                    <p class="mb-0">Brigham Young University<br>Intended Major: Information Systems<br>2025 – Expected 2030</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm text-center p-4">
+                    <div><span class="icon-circle mb-3"><i class="bi bi-tools"></i></span></div>
+                    <h3 class="h5 fw-bold">Experience</h3>
+                    <p class="mb-0">Beast Mowed, Deer Lodge, MT<br>Landscape Division Lead<br>Promoted through 4 roles since 2019</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm text-center p-4">
+                    <div><span class="icon-circle mb-3"><i class="bi bi-translate"></i></span></div>
+                    <h3 class="h5 fw-bold">Languages</h3>
+                    <p class="mb-0">English: Native<br>Spanish: Fluent<br>Peru Cusco Mission, 2023 – 2025</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Beyond work -->
+        <section class="mb-4">
+            <h2 class="fw-bold mb-3">Beyond Work</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="images/squat.jpg" class="card-img-top cover" alt="Man doing a barbell back squat">
+                        <div class="card-body">
+                            <h3 class="h5 fw-bold">Under the Bar</h3>
+                            <p class="card-text">A page I built from scratch about why I lift, the program I follow, and how to get started.</p>
+                            <a href="scratch/scratch.html" class="btn btn-primary">Visit the page <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="images/gym2.jpg" class="card-img-top cover" alt="Lifter setting up under a barbell">
+                        <div class="card-body">
+                            <h3 class="h5 fw-bold">Level Up Lifting</h3>
+                            <p class="card-text">A workout tracker game: log your lifts, earn XP, spin for daily challenges, and level up over time.</p>
+                            <a href="app/app.html" class="btn btn-primary">Try the app <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-primary text-white py-4">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <span>© 2026 Eli Hathaway</span>
+            <a href="https://github.com/elihathaway17-gif" class="text-white fs-4" target="_blank" rel="noopener" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
