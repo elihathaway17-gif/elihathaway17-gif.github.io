@@ -1,0 +1,42 @@
+body {
+    background-color: #c0c0c0;
+    color: #1c1c1c;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #1d4e89;
+}
+
+#top, .footer {
+    background-color: #333333;
+    color: #f1f1f1;
+    text-align: center;
+    padding: 20px;
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+    background-color: #333333;
+    padding: 10px;
+}
+
+.nav a {
+    color: #f1f1f1;
+    margin-right: 20px;
+}
+
+#why, #split, #tips, #video, #data, #app {
+    background-color: #f5f5f5;
+    padding: 20px;
+    margin: 20px;
+}
+
+img {
+    max-width: 400px;
+}
+
+#top a, .footer a {
+    color: #f1f1f1;
+}
